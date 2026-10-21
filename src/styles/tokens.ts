@@ -34,9 +34,10 @@ export const colors = {
 
 export const typography = {
   fonts: {
-    display: 'Sora, sans-serif',
-    headline: 'Plus Jakarta Sans, sans-serif',
-    body: 'DM Sans, sans-serif',
+    display: 'Bricolage Grotesque, sans-serif',
+    headline: 'Bricolage Grotesque, sans-serif',
+    heading: 'Bricolage Grotesque, sans-serif',
+    body: 'Manrope, sans-serif',
     mono: 'Space Mono, monospace',
   },
 } as const;

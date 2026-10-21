@@ -21,7 +21,7 @@ export const WaitlistCta: React.FC<WaitlistCtaProps> = ({ onOpenWaitlist }) => {
       <div className="absolute top-0 right-1/4 w-80 h-80 bg-brand-green/15 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-4xl mx-auto px-5 sm:px-8 text-center relative z-10">
-        <h2 className="text-3xl sm:text-5xl font-extrabold font-sora text-white leading-tight mb-8">
+        <h2 className="text-3xl sm:text-5xl font-extrabold font-heading text-white leading-tight mb-8">
           Join the waitlist now
         </h2>
 

@@ -22,7 +22,7 @@ export const Community: React.FC = () => {
                 />
               </svg>
             </div>
-            <h3 className="font-sora font-bold text-base text-brand-dark dark:text-dark-text mb-2">
+            <h3 className="font-heading font-bold text-base text-brand-dark dark:text-dark-text mb-2">
               {communityData.cards[0].title}
             </h3>
             <p className="text-sm text-brand-muted dark:text-dark-muted leading-relaxed">
@@ -41,7 +41,7 @@ export const Community: React.FC = () => {
                 />
               </svg>
             </div>
-            <h3 className="font-sora font-bold text-base text-brand-dark dark:text-dark-text mb-2">
+            <h3 className="font-heading font-bold text-base text-brand-dark dark:text-dark-text mb-2">
               {communityData.cards[1].title}
             </h3>
             <p className="text-sm text-brand-muted dark:text-dark-muted leading-relaxed">

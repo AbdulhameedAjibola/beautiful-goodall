@@ -72,7 +72,7 @@ export const Features: React.FC = () => {
                 )}
               </div>
 
-              <h3 className="text-xl font-bold text-brand-dark dark:text-dark-text mb-2.5 font-sora">
+              <h3 className="text-xl font-bold text-brand-dark dark:text-dark-text mb-2.5 font-heading">
                 {feature.title}
               </h3>
               <p className="text-sm sm:text-base text-brand-muted dark:text-dark-muted leading-relaxed">

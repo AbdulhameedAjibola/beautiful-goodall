@@ -139,7 +139,7 @@ export const WaitlistSuccessPage: React.FC<WaitlistSuccessPageProps> = ({
             </svg>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl font-extrabold font-sora text-brand-dark dark:text-dark-text tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-4xl font-extrabold font-heading text-brand-dark dark:text-dark-text tracking-tight mb-3">
             You have successfully joined the waitlist!
           </h1>
 
@@ -151,7 +151,7 @@ export const WaitlistSuccessPage: React.FC<WaitlistSuccessPageProps> = ({
         {/* Share Your Link Now Section */}
         <section className="bg-white dark:bg-dark-card border border-brand-border dark:border-dark-border rounded-3xl p-6 sm:p-8 mb-10 text-left">
           <div className="flex items-center justify-between mb-2">
-            <h2 className="text-lg sm:text-xl font-bold font-sora text-brand-dark dark:text-dark-text">
+            <h2 className="text-lg sm:text-xl font-bold font-heading text-brand-dark dark:text-dark-text">
               Share your link now
             </h2>
             {userData.refCode && (
@@ -232,7 +232,7 @@ export const WaitlistSuccessPage: React.FC<WaitlistSuccessPageProps> = ({
         <section className="bg-white dark:bg-dark-card border border-brand-border dark:border-dark-border rounded-3xl p-6 sm:p-8 mb-10 text-left">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
             <div>
-              <h2 className="text-xl sm:text-2xl font-extrabold font-sora text-brand-dark dark:text-dark-text">
+              <h2 className="text-xl sm:text-2xl font-extrabold font-heading text-brand-dark dark:text-dark-text">
                 Waitlist Rewards
               </h2>
             </div>
@@ -253,7 +253,7 @@ export const WaitlistSuccessPage: React.FC<WaitlistSuccessPageProps> = ({
                 </span>
               </div>
               <div>
-                <h4 className="text-lg font-bold font-sora text-brand-dark dark:text-dark-text mb-1">
+                <h4 className="text-lg font-bold font-heading text-brand-dark dark:text-dark-text mb-1">
                   First 6 Months Free
                 </h4>
                 <p className="text-xs text-brand-muted dark:text-dark-muted leading-relaxed mb-4">
@@ -279,7 +279,7 @@ export const WaitlistSuccessPage: React.FC<WaitlistSuccessPageProps> = ({
                 </span>
               </div>
               <div>
-                <h4 className="text-lg font-bold font-sora text-brand-dark dark:text-dark-text mb-1">
+                <h4 className="text-lg font-bold font-heading text-brand-dark dark:text-dark-text mb-1">
                   First 4 Months Free
                 </h4>
                 <p className="text-xs text-brand-muted dark:text-dark-muted leading-relaxed mb-4">
@@ -305,7 +305,7 @@ export const WaitlistSuccessPage: React.FC<WaitlistSuccessPageProps> = ({
                 </span>
               </div>
               <div>
-                <h4 className="text-lg font-bold font-sora text-brand-dark dark:text-dark-text mb-1">
+                <h4 className="text-lg font-bold font-heading text-brand-dark dark:text-dark-text mb-1">
                   First 2 Months Free
                 </h4>
                 <p className="text-xs text-brand-muted dark:text-dark-muted leading-relaxed mb-4">
@@ -327,7 +327,7 @@ export const WaitlistSuccessPage: React.FC<WaitlistSuccessPageProps> = ({
           <div className="p-6 sm:p-8 border-b border-brand-border dark:border-dark-border">
             <div className="flex items-center justify-between">
               <div>
-                <h3 className="text-2xl font-extrabold font-sora text-brand-dark dark:text-dark-text">
+                <h3 className="text-2xl font-extrabold font-heading text-brand-dark dark:text-dark-text">
                   Waitlist Leaderboard
                 </h3>
               </div>
@@ -413,7 +413,7 @@ export const WaitlistSuccessPage: React.FC<WaitlistSuccessPageProps> = ({
         {/* Position Callout Directly Beneath the Leaderboard */}
         <div className="bg-gradient-to-r from-stone-900 to-black dark:from-[#181b16] dark:to-[#121411] border border-stone-800 dark:border-dark-border text-white rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-left mb-6">
           <div>
-            <div className="text-2xl sm:text-3xl font-extrabold font-sora text-white">
+            <div className="text-2xl sm:text-3xl font-extrabold font-heading text-white">
               You are at: <span className="text-brand-green">#{position}!</span>
             </div>
             <p className="text-xs sm:text-sm text-stone-300 dark:text-stone-400 mt-1">

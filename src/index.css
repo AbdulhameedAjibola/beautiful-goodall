@@ -21,14 +21,14 @@
 body {
   background-color: var(--bg-main);
   color: var(--text-main);
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Manrope', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-h1, h2, h3, h4, .font-heading {
-  font-family: 'Sora', sans-serif;
+h1, h2, h3, h4, h5, h6, .font-heading, .font-bricolage {
+  font-family: 'Bricolage Grotesque', sans-serif;
 }
 
 .badge-pill {

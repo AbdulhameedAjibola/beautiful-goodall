@@ -42,7 +42,7 @@ export const HowItWorks: React.FC = () => {
               </div>
             </div>
 
-            <h3 className="text-lg font-bold text-brand-dark dark:text-dark-text mb-2 font-sora">
+            <h3 className="text-lg font-bold text-brand-dark dark:text-dark-text mb-2 font-heading">
               {howItWorksSteps[0].title}
             </h3>
             <p className="text-sm text-brand-muted dark:text-dark-muted leading-relaxed">
@@ -79,7 +79,7 @@ export const HowItWorks: React.FC = () => {
               </div>
             </div>
 
-            <h3 className="text-lg font-bold text-brand-dark dark:text-dark-text mb-2 font-sora">
+            <h3 className="text-lg font-bold text-brand-dark dark:text-dark-text mb-2 font-heading">
               {howItWorksSteps[1].title}
             </h3>
             <p className="text-sm text-brand-muted dark:text-dark-muted leading-relaxed">
@@ -115,7 +115,7 @@ export const HowItWorks: React.FC = () => {
               </p>
             </div>
 
-            <h3 className="text-lg font-bold text-brand-dark dark:text-dark-text mb-2 font-sora">
+            <h3 className="text-lg font-bold text-brand-dark dark:text-dark-text mb-2 font-heading">
               {howItWorksSteps[2].title}
             </h3>
             <p className="text-sm text-brand-muted dark:text-dark-muted leading-relaxed">

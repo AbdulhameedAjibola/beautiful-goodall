@@ -43,7 +43,7 @@ export const Faq: React.FC = () => {
                   onClick={() => toggleItem(item.id)}
                   className="w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-green"
                 >
-                  <span className="font-sora font-bold text-base sm:text-lg text-brand-dark dark:text-dark-text">
+                  <span className="font-heading font-bold text-base sm:text-lg text-brand-dark dark:text-dark-text">
                     {item.question}
                   </span>
                   <span

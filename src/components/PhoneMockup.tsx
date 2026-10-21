@@ -27,7 +27,7 @@ export const PhoneMockup: React.FC = () => {
                 alt="Levo Submark"
                 className="w-7 h-7 rounded-lg object-contain"
               />
-              <span className="text-xs font-bold font-sora text-brand-dark dark:text-dark-text tracking-tight">
+              <span className="text-xs font-bold font-heading text-brand-dark dark:text-dark-text tracking-tight">
                 Today's Fuel
               </span>
             </div>
@@ -43,7 +43,7 @@ export const PhoneMockup: React.FC = () => {
                 <div className="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-terra bg-brand-terra/10 dark:bg-brand-terra/20 px-2 py-0.5 rounded mb-1 font-mono">
                   Lunch Log
                 </div>
-                <h4 className="font-sora font-bold text-base text-brand-dark dark:text-dark-text leading-tight">
+                <h4 className="font-heading font-bold text-base text-brand-dark dark:text-dark-text leading-tight">
                   {mockupMeal.title}
                 </h4>
                 <p className="text-xs text-brand-muted dark:text-dark-muted mt-0.5">

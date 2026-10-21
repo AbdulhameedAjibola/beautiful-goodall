@@ -56,7 +56,7 @@ export const TrustStrip: React.FC = () => {
                 )}
               </div>
               <div>
-                <h3 className="text-sm font-bold text-brand-dark dark:text-dark-text font-sora">
+                <h3 className="text-sm font-bold text-brand-dark dark:text-dark-text font-heading">
                   {point.title}
                 </h3>
                 <p className="text-xs text-brand-muted dark:text-dark-muted mt-0.5 leading-snug">

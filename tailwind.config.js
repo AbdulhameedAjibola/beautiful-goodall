@@ -33,10 +33,13 @@ export default {
         },
       },
       fontFamily: {
-        sora: ['Sora', 'sans-serif'],
-        jakarta: ['Plus Jakarta Sans', 'sans-serif'],
+        heading: ['"Bricolage Grotesque"', 'sans-serif'],
+        bricolage: ['"Bricolage Grotesque"', 'sans-serif'],
+        sora: ['"Bricolage Grotesque"', 'sans-serif'],
+        body: ['Manrope', 'sans-serif'],
+        manrope: ['Manrope', 'sans-serif'],
+        jakarta: ['Manrope', 'sans-serif'],
         mono: ['Space Mono', 'monospace'],
-        body: ['DM Sans', 'sans-serif'],
       },
       boxShadow: {
         subtle: '0px 2px 8px -1px rgba(0, 0, 0, 0.04), 0px 1px 3px -0.5px rgba(202, 102, 20, 0.02)',

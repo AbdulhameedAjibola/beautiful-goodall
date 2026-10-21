@@ -27,7 +27,7 @@ export const Roadmap: React.FC = () => {
                     {item.badge}
                   </span>
                 </div>
-                <h3 className="text-lg font-bold text-brand-dark dark:text-dark-text mb-2 font-sora">
+                <h3 className="text-lg font-bold text-brand-dark dark:text-dark-text mb-2 font-heading">
                   {item.title}
                 </h3>
                 <p className="text-sm text-brand-muted dark:text-dark-muted leading-relaxed">

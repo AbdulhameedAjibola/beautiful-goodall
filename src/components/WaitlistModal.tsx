@@ -146,7 +146,7 @@ export const WaitlistModal: React.FC<WaitlistModalProps> = ({
 
         <h3
           id="modal-title"
-          className="text-2xl sm:text-3xl font-extrabold font-sora text-brand-dark dark:text-dark-text leading-tight mb-2"
+          className="text-2xl sm:text-3xl font-extrabold font-heading text-brand-dark dark:text-dark-text leading-tight mb-2"
         >
           Join the Levo Explorer Waitlist
         </h3>
