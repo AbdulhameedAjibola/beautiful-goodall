@@ -70,8 +70,6 @@ export const heroData = {
     'Levo is here to help you accurately track the macros in your local Nigerian dishes based on a database built extensively on local meals and ingredients. Accurately track macros, calories, without second guessing, or giving up your loved meals for generic western foods.',
   primaryCtaText: 'Get early access',
   secondaryCtaText: 'See how it works',
-  socialProofCount: '2,400+ pioneers',
-  socialProofCities: 'Lagos, Abuja, & Nairobi',
   mockupMeal: {
     title: 'Party Jollof & Grilled Croaker',
     portion: '1 serving (320g) + Grilled pepper fish',

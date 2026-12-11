@@ -36,7 +36,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWaitlist }) => {
             </p>
 
             {/* Dual Action CTAs */}
-            <div className="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-10">
+            <div className="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
               <button
                 onClick={onOpenWaitlist}
                 className="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-brand-terra text-white font-semibold text-base hover:brightness-110 active:scale-[0.98] transition-all"
@@ -54,24 +54,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWaitlist }) => {
               >
                 {heroData.secondaryCtaText}
               </a>
-            </div>
-
-            {/* Social Proof Pill */}
-            <div className="flex items-center gap-4 text-xs font-medium text-brand-muted dark:text-dark-muted pt-2 border-t border-brand-border/70 dark:border-dark-border w-full sm:w-auto">
-              <div className="flex -space-x-2">
-                <div className="w-7 h-7 rounded-full bg-emerald-100 dark:bg-emerald-950/80 border-2 border-white dark:border-dark-card flex items-center justify-center text-[10px] font-bold text-emerald-800 dark:text-emerald-300">
-                  KO
-                </div>
-                <div className="w-7 h-7 rounded-full bg-amber-100 dark:bg-amber-950/80 border-2 border-white dark:border-dark-card flex items-center justify-center text-[10px] font-bold text-amber-800 dark:text-amber-300">
-                  TA
-                </div>
-                <div className="w-7 h-7 rounded-full bg-orange-100 dark:bg-orange-950/80 border-2 border-white dark:border-dark-card flex items-center justify-center text-[10px] font-bold text-orange-800 dark:text-orange-300">
-                  CE
-                </div>
-              </div>
-              <p>
-                Over <strong className="text-brand-dark dark:text-dark-text font-semibold">{heroData.socialProofCount}</strong> waiting across {heroData.socialProofCities}.
-              </p>
             </div>
           </div>
 
