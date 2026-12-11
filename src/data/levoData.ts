@@ -1,3 +1,6 @@
+import primaryLogo from '../assets/levo-logo.png';
+import submarkLogo from '../assets/levo-icon.png';
+
 export interface NavLink {
   label: string;
   href: string;
@@ -47,8 +50,8 @@ export interface FaqItem {
 }
 
 export const levoAssets = {
-  primaryLogo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuA5vuSXaw1_YKMZXe4OTnm1gZiyAuxefPSRYAWBtc_2kz1h6b0JDSoe34ib-oY9um7OVd5AdPklo0YSwb_sCYhGzAVrqiNfHMOQRhJufVGGK_dBD7FSvMNBoeWV618mZyMfThLaaKYGzFSkxVKgv9CxLwna-UT5lZGYv7vUVr_M_AAJmNaCgXtsp92c28aorTQxqxByQL-I5GIxDQ9nNHvc47ms3jLJYaUdnX2nyETgkkT3SXC0psBSpo-WrU2rFwjrzLw',
-  submarkLogo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCAT2K3rchdGc9kpFYsQk33dNoOnmB8F4nZT0_bactVeLZl7ia0S8nJOfe_rO3BD9-l1b8kyXYNraHzV2bom9tvEqC4n_xYOr_wDKO09hWC0klGFU5X_0imBksBTmNrDC9boi706x9i9ScKiAtH5Zbw3PIMv-DpH3InZkk8KyOfYRXnCYW_1Ips76A119RY659tRNVVBfs0vdYKA4xTYkdOqmWww4NoFK4HxUoVT-IdIan00Ujf5Q6pu4oqrO5evGG_D5E',
+  primaryLogo,
+  submarkLogo,
 };
 
 export const navLinks: NavLink[] = [
