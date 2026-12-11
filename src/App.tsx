@@ -132,6 +132,19 @@ export const App: React.FC = () => {
 
   const isSuccessPage = currentPath.includes('/waitlist-success');
 
+  useEffect(() => {
+    document.title = isSuccessPage
+      ? 'Waitlist Confirmed | Levo'
+      : 'Levo — Nigerian & African Nutrition, Calorie & Macro Tracker App';
+
+    const robotsMeta = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
+    if (robotsMeta) {
+      robotsMeta.content = isSuccessPage
+        ? 'noindex, nofollow'
+        : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+    }
+  }, [isSuccessPage]);
+
   return (
     <ThemeProvider>
       {isSuccessPage ? (

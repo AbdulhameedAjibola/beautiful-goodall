@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /waitlist-success
+
+Sitemap: https://levo.com.ng/sitemap.xml

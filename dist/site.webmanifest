@@ -1,0 +1,17 @@
+{
+  "name": "Levo — Nigerian & African Nutrition & Fitness",
+  "short_name": "Levo",
+  "description": "The nutrition and fitness app built for real Nigerian and Pan-African meals. Accurately track calories and macros without giving up local dishes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBFBFA",
+  "theme_color": "#4A7C0F",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
